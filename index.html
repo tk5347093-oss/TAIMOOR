@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Taimoor Gaming Hub</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #050505;
+            color: white;
+        }
+
+        /* Navigation */
+        nav {
+            height: 70px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 8%;
+            background: #080808;
+            border-bottom: 1px solid #222;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #00ff66;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        nav a:hover {
+            color: #00ff66;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: calc(100vh - 70px);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+            background:
+                radial-gradient(circle at center,
+                #12351f 0%,
+                #07100b 35%,
+                #050505 70%);
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .tag {
+            color: #00ff66;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 70px;
+            line-height: 1;
+            margin-bottom: 20px;
+        }
+
+        h1 span {
+            color: #00ff66;
+            text-shadow: 0 0 25px #00ff66;
+        }
+
+        .hero p {
+            color: #aaa;
+            font-size: 18px;
+            margin-bottom: 35px;
+        }
+
+        /* Buttons */
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .btn {
+            padding: 14px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .primary {
+            background: #00ff66;
+            color: #000;
+        }
+
+        .secondary {
+            border: 1px solid #00ff66;
+            color: #00ff66;
+        }
+
+        .btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 0 20px #00ff66;
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+
+            nav {
+                padding: 0 5%;
+            }
+
+            nav div a {
+                margin-left: 10px;
+                font-size: 14px;
+            }
+
+            h1 {
+                font-size: 45px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .buttons {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+
+        <div class="logo">
+            TAIMOOR GAMING
+        </div>
+
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Games</a>
+            <a href="#">Videos</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="tag">
+                🎮 GAMING • CODING • CONTENT
+            </div>
+
+            <h1>
+                LEVEL UP<br>
+                <span>YOUR GAME</span>
+            </h1>
+
+            <p>
+                Welcome to Taimoor Gaming Hub.
+                Explore games, gaming content and coding projects.
+            </p>
+
+            <div class="buttons">
+
+                <a href="#" class="btn primary">
+                    🎮 Explore Games
+                </a>
+
+                <a href="#" class="btn secondary">
+                    📹 Watch Videos
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+</html>
